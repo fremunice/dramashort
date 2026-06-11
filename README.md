@@ -67,8 +67,8 @@
 
 ```bash
 # 1. Clone repositori
-git clone <repo-url>
-cd laravel13
+git clone https://github.com/fremunice/dramashort
+cd dramashort
 
 # 2. Install dependencies PHP
 composer install
