@@ -114,7 +114,7 @@ php artisan sail:install
 ./vendor/bin/sail npm run build
 ```
 
-## 🧪 Testing
+## Testing
 
 ```bash
 # Jalankan semua test
@@ -124,7 +124,7 @@ composer test
 php artisan test
 ```
 
-## 🔧 Scripts Available
+## Scripts Available
 
 | Script                  | Deskripsi                                       |
 | ----------------------- | ------------------------------------------------ |
@@ -134,7 +134,7 @@ php artisan test
 | `npm run build`         | Build frontend assets                            |
 | `npm run dev`           | Vite development server dengan HMR               |
 
-## 🐳 Docker Environment
+## Docker Environment
 
 Aplikasi sudah dikonfigurasi dengan **Laravel Sail** menggunakan `compose.yaml`:
 
@@ -144,7 +144,7 @@ Aplikasi sudah dikonfigurasi dengan **Laravel Sail** menggunakan `compose.yaml`:
 | **mysql**    | `mysql:8.4`  | `3306`          |
 | **redis**    | `redis:alpine`| `6379`          |
 
-## 🗺️ Web Routes
+## Web Routes
 
 | Method | URL                           | Description               |
 | ------ | ----------------------------- | ------------------------- |
@@ -153,10 +153,10 @@ Aplikasi sudah dikonfigurasi dengan **Laravel Sail** menggunakan `compose.yaml`:
 | GET    | `/detail/{platform}/{id}`     | Detail drama              |
 | GET    | `/watch/{platform}/{id}?ep=1` | Pemutar video & episode   |
 
-## 🤝 Kontribusi
+## Kontribusi
 
 Silakan buka *issue* atau kirim *pull request* untuk perbaikan atau fitur baru.
 
-## 📄 Lisensi
+## Lisensi
 
-[MIT License](LICENSE.md) — Hak cipta © 2026 DramaShort.
+[MIT License](LICENSE.md) — Hak cipta © 2026 DRAMASHORT.

@@ -134,7 +134,7 @@ return [
     ],
 
     'v2_api' => [
-        'base_url' => env('PRIV_API_BASE_URL', 'https://priv-api.anichin.bio/api'),
+        'base_url' => env('PRIV_ANICHIN_API_BASE_URL', 'https://priv-api.anichin.bio/api'),
         'key' => env('PRIV_ANICHIN_API_KEY'),
     ],
 
